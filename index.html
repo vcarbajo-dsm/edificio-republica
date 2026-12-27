@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wiki — República dos Ausentes</title>
+<meta name="claude:search" content="Wiki do primeiro livro de República dos Ausentes, ambientado em 2055: personagens, lugares, organizações, tecnologia e gerador de fichas copiáveis.">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;--bg:#e4e6e8;--card:#f4f5f6;--tx:#17191f;--mut:#50545f;--ln:#b9bdc4;--ac:#6a2bb5;--am:#8a5200;--tl:#0d5c6b}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#10161d;--card:#19222c;--tx:#e6e9ee;--mut:#a3adba;--ln:#334252;--ac:#c18cff;--am:#ffb547;--tl:#4cc3d3}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#10161d;--card:#19222c;--tx:#e6e9ee;--mut:#a3adba;--ln:#334252;--ac:#c18cff;--am:#ffb547;--tl:#4cc3d3}
+*,*:before,*:after{box-sizing:inherit}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.65 'Atkinson Hyperlegible',system-ui,sans-serif}
+h1,h2,h3{font-family:'Big Shoulders Display',Impact,sans-serif;line-height:1.05;margin:0 0 .5em}
+h1{font-size:clamp(2.6rem,7vw,4.6rem)}h2{font-size:2rem;margin-top:1.4em;border-bottom:2px solid var(--ln);padding-bottom:.2em}h3{font-size:1.45rem;color:var(--tl)}
+a{color:var(--ac)}:focus-visible{outline:3px solid var(--am);outline-offset:2px}
+.app{max-width:1120px;margin:auto;display:grid;grid-template-columns:230px minmax(0,1fr);gap:40px;padding:24px}
+nav{position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px);align-self:start}
+.logo{font:900 1.5rem/1 'Big Shoulders Display',Impact,sans-serif;margin-bottom:16px}
+nav a{display:block;padding:8px 12px;text-decoration:none;color:var(--tx);border-left:3px solid var(--ln)}
+nav a[aria-current]{border-color:var(--ac);background:var(--card);font-weight:700}
+input,textarea{width:100%;font:inherit;color:var(--tx);background:var(--card);border:1px solid var(--ln);border-radius:4px;padding:9px}
+#q{margin-bottom:12px}
+main{max-width:720px}section[hidden],[hidden]{display:none!important}
+.hero{display:flex;gap:28px;align-items:flex-end;flex-wrap:wrap}.hero>div:first-child{flex:1 1 300px}
+.predio{display:grid;grid-template-columns:repeat(6,14px);gap:4px;padding:10px;border:2px solid var(--ln);border-bottom-width:8px}
+.predio i{height:9px;background:var(--ln)}.predio i.on{background:var(--am);box-shadow:0 0 7px var(--am)}
+figure{margin:0}figcaption{font-size:.85rem;color:var(--mut);text-align:center}
+.ficha{background:var(--card);border-top:4px solid var(--ac);padding:18px 20px;margin:18px 0}.ficha h3{margin-bottom:.3em}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;background:var(--card);padding:18px}dt{color:var(--am);font-weight:700}dd{margin:0}
+label{display:block;font-weight:700;margin:12px 0 4px}
+button{font:inherit;font-weight:700;margin-top:16px;padding:11px 20px;border:0;border-radius:4px;background:var(--ac);color:var(--bg);cursor:pointer}
+footer{margin-top:48px;color:var(--mut);font-size:.9rem}
+@media(max-width:760px){.app{grid-template-columns:1fr;gap:20px;padding:16px}nav{position:static}nav ul{display:flex;flex-wrap:wrap;gap:4px}nav a{border-left:0;border-bottom:3px solid var(--ln)}}
+nav ul{list-style:none;padding:0;margin:0}
+
+:root,:root[data-theme]{color-scheme:dark;--bg:#0d0618;--card:#1a0d30;--tx:#f1e9ff;--mut:#b7a6d6;--ln:#4d2b85;--ac:#c56bff;--am:#ff8ae2;--tl:#72e5ff}
+body{background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97'%3E%3Cpath d='M28 0v16L0 32v33l28 16v16M28 81l28-16V32L28 16' fill='none' stroke='%239b4dff' stroke-opacity='.18'/%3E%3C/svg%3E")}
+h1,h2{text-shadow:0 0 6px var(--ac),0 0 22px #8a2be2}
+.app{max-width:1240px}main{max-width:none}section:not(#personagens){max-width:760px}
+nav a{background:var(--card);margin-bottom:4px;border:0;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);padding-left:18px}
+nav a[aria-current]{background:var(--ac);color:var(--bg)}
+button{box-shadow:0 0 14px var(--ac)}
+.predio i{clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);height:12px}
+.perfil{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:28px 0;padding:20px;background:var(--card);border:1px solid var(--ac);box-shadow:0 0 18px #8a2be266}
+.perfil>div:last-child{grid-column:span 2}.perfil h2{margin-top:0}
+.hex{display:block;width:100%;max-width:240px;margin:0 auto 14px;filter:drop-shadow(0 0 8px var(--ac))}
+.perfil dl{padding:0;margin:0;font-size:.9rem;gap:4px 10px;background:none}
+@media(max-width:860px){.perfil{grid-template-columns:1fr}.perfil>div:last-child{grid-column:auto}}
+
+/* Expansão da wiki */
+.perfil{grid-template-columns:minmax(190px, .8fr) minmax(0,2fr);align-items:start}
+.perfil>div:last-child{grid-column:auto}
+.perfil .bio p{margin-top:.35em}
+.foto-ref{display:block}.hex.foto{display:block;width:100%;max-width:260px;aspect-ratio:4/5;object-fit:cover;clip-path:polygon(12% 0,88% 0,100% 18%,100% 82%,88% 100%,12% 100%,0 82%,0 18%);border:2px solid var(--ac);filter:drop-shadow(0 0 8px var(--ac))}.perfil figcaption{margin:8px 0 14px}
+.tag{display:inline-block;border:1px solid var(--ac);color:var(--am);padding:2px 8px;margin:2px 5px 6px 0;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}
+.bloco{background:var(--card);border-left:3px solid var(--tl);padding:14px 18px;margin:14px 0}
+.bloco h3{margin:.2em 0 .45em}
+.grid-info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.grid-info>div{background:var(--card);padding:14px;border:1px solid var(--ln)}
+#fichaForm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+#fichaForm .full{grid-column:1/-1}
+#fichaForm label{margin-top:10px}
+#fichaForm input,#fichaForm textarea,#fichaForm select{width:100%;font:inherit;color:var(--tx);background:var(--card);border:1px solid var(--ln);border-radius:4px;padding:10px}
+#resultadoFicha{margin-top:24px;padding:18px;background:var(--card);border:1px solid var(--ac);box-shadow:0 0 18px #8a2be244}
+#textoFicha{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);border:1px solid var(--ln);padding:14px;border-radius:4px;font: .95rem/1.55 'Atkinson Hyperlegible',sans-serif}
+.botoes{display:flex;gap:10px;flex-wrap:wrap}
+button.sec{background:transparent;color:var(--tx);border:1px solid var(--ac);box-shadow:none}
+.nota{font-size:.9rem;color:var(--mut)}
+@media(max-width:600px){#fichaForm,.grid-info{grid-template-columns:1fr}#fichaForm .full{grid-column:auto}.perfil{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body>
+<div class="app">
+<nav aria-label="Páginas da wiki">
+<div class="logo">República dos Ausentes</div>
+<input id="q" type="search" placeholder="Buscar na wiki" aria-label="Buscar na wiki">
+<ul>
+<li><a href="#inicio">Sinopse</a></li><li><a href="#personagens">Personagens</a></li><li><a href="#criar">Criar personagem</a></li><li><a href="#kingslandia">Kingslândia</a></li><li><a href="#edificio">Edifício República</a></li><li><a href="#mmp">MMP</a></li><li><a href="#iris">ÍRIS e PRONA</a></li>
+</ul>
+</nav>
+<main>
+<p id="vazio" hidden role="status">Nada encontrado. Tente um nome, como “Laura” ou “PRONA”.</p>
+
+<section id="inicio">
+<div class="hero"><div><h1>República dos Ausentes</h1><p>Brasil, 2055. Os sistemas decidem quem conta. No Edifício República vivem os que ficaram de fora.</p></div>
+<figure><div class="predio" id="predio" aria-hidden="true"></div><figcaption>Edifício República, 18 andares</figcaption></figure></div>
+<h2>Sinopse</h2>
+<p>Em Kingslândia, cidade de passado industrial no interior paulista, um antigo condomínio de luxo foi abandonado e depois ocupado. Ali vivem pessoas à margem de instituições cada vez mais automatizadas.</p>
+<p>É à porta desse prédio que Estêvão aparece, gravemente ferido e sem falar do passado. Parece ser um pesquisador que perdeu a carreira depois que uma inteligência artificial se apropriou do seu trabalho. Para se recuperar, ele terá de fazer algo que os livros não ensinaram: conviver.</p>
+<p><strong>O que acontece quando uma sociedade passa a considerar dispensáveis as pessoas que deveria servir?</strong></p>
+<h2>Sobre a obra</h2>
+<dl><dt>Gêneros</dt><dd>Suspense urbano, drama social, mistério e cyberpunk brasileiro</dd><dt>Formato</dt><dd>Primeiro livro — 2055. História interativa: leitores criam e interpretam personagens</dd><dt>Classificação</dt><dd>+18: sexualidade, violência, drogas, exploração e conflitos psicológicos</dd></dl>
+<h2>O Brasil de 2055</h2>
+<p>Um governo de direita prioriza segurança, eficiência e parcerias público-privadas. Há eleições e instituições, mas movimentos sociais são vigiados e criminalizados. Assistentes de IA, biometria e triagens automáticas fazem parte da rotina, enquanto bairros inteiros convivem com conexão instável e equipamentos obsoletos.</p>
+</section>
+
+<section id="personagens">
+<h1>Personagens</h1>
+<p>Os perfis abaixo apresentam apenas informações pertinentes ao primeiro livro, ambientado em 2055. Segredos e acontecimentos posteriores foram omitidos para preservar as revelações da história. As imagens são referências visuais de pessoas reais; os personagens continuam sendo ficcionais e independentes.</p>
+
+<article class="perfil">
+<div>
+<a class="foto-ref" href="https://iv1.lisimg.com/image/9838559/740full-jack-falahee.jpg" target="_blank" rel="noopener"><img class="hex foto" src="https://iv1.lisimg.com/image/9838559/740full-jack-falahee.jpg" alt="Fotografia de Jack Falahee" loading="lazy"></a><figcaption>Fotografia de referência: Jack Falahee</figcaption>
+<dl><dt>Nome</dt><dd>Estêvão</dd><dt>Idade</dt><dd>34 anos em 2055</dd><dt>Gênero</dt><dd>Homem</dd><dt>Sexualidade</dt><dd>Gay</dd><dt>Ocupação</dt><dd>Doutor em Sociologia Urbana; pesquisador</dd><dt>Residência</dt><dd>Edifício República</dd></dl>
+</div>
+<div class="bio">
+<h2>Estêvão</h2><span class="tag">Protagonista</span><span class="tag">Perfil estabelecido</span>
+<h3>Descrição física</h3>
+<p>Homem adulto de cabelos castanho-escuros, geralmente curtos e bem cuidados; sobrancelhas marcadas, olhos escuros, barba curta e rosto anguloso, com maxilar definido. Sua expressão costuma ser séria e controlada; quando sorri, os traços ficam mais suaves. </p>
+<h3>Personalidade</h3>
+<p>Culto, analítico, articulado e reservado. Tem orgulho da própria formação e pode ser arrogante, pedante ou excessivamente corretivo. Costuma transformar situações cotidianas em problemas conceituais, recorrer a referências acadêmicas e demonstrar dificuldade em admitir que não sabe algo. A ironia e o autocontrole funcionam como proteção. No início, tende a observar pessoas como objetos de estudo e subestima conhecimentos construídos fora da universidade. Seu arco exige aprender a escutar, pedir ajuda e reconhecer a inteligência prática dos outros.</p>
+<p>Não perde a inteligência nem o humor ao amadurecer: aprende a usá-los com mais responsabilidade. Raramente demonstra vulnerabilidade emocional e costuma intelectualizar a própria dor. Sua primeira manifestação aberta de choro acontece apenas na continuação, em uma conversa íntima com Elias.</p>
+<h3>História</h3>
+<p>É doutor em Sociologia Urbana e pesquisou desigualdade, moradia, trabalho, automação e exclusão social. Sua trajetória acadêmica foi profundamente afetada pela apropriação de seu trabalho por sistemas automatizados. Chega ao Edifício República gravemente ferido, sem explicar o que aconteceu e apresentando-se apenas como Estêvão. Prefere manter detalhes de sua vida anterior em sigilo.</p>
+<h3>Arco, conflitos e relações</h3>
+<p>Seu principal desafio é aprender a conviver com pessoas cujas experiências não cabem em suas teorias. Sua aproximação com os moradores do República põe à prova suas certezas acadêmicas, seu orgulho e sua capacidade de confiar. A relação com Elias começa com estranhamento, humor e provocações, e se torna uma parte importante de sua experiência no edifício.</p>
+<h3>Voz e maneirismos</h3>
+<p>Fala com precisão, frases bem construídas e vocabulário acadêmico, especialmente quando está desconfortável. Usa ironia seca, corrige termos e tenta manter compostura. Quando está genuinamente interessado, faz perguntas atentas e escuta mais do que admite.</p>
+</div>
+</article>
+
+<article class="perfil">
+<div>
+<a class="foto-ref" href="https://imagez.tmz.com/image/0b/o/2019/06/24/0b12a33ec6b853949667cdd0ea79f7f0_lg.png" target="_blank" rel="noopener"><img class="hex foto" src="https://imagez.tmz.com/image/0b/o/2019/06/24/0b12a33ec6b853949667cdd0ea79f7f0_lg.png" alt="Fotografia de Nev Schulman" loading="lazy"></a><figcaption>Fotografia de referência: Nev Schulman</figcaption>
+<dl><dt>Nome</dt><dd>Elias Machado da Costa</dd><dt>Idade</dt><dd>Adulto; idade exata a confirmar</dd><dt>Gênero</dt><dd>Homem</dd><dt>Sexualidade</dt><dd>A definir no cânone</dd><dt>Ocupação</dt><dd>Ajuda em reparos, distribuição de alimentos e tarefas comunitárias</dd><dt>Residência</dt><dd>Edifício República</dd></dl>
+</div>
+<div class="bio">
+<h2>Elias Machado da Costa</h2><span class="tag">Protagonista</span><span class="tag">Perfil estabelecido</span>
+<h3>Descrição física</h3>
+<p>Homem adulto de cabelos escuros, barba e corpo naturalmente peludo. Tem sorriso espontâneo, expressão expansiva e aparência descontraída. É conhecido por ter pouca paciência para roupas e frequentemente circula sem camisa ou nu em espaços privados onde isso é apropriado e consentido. </p>
+<h3>Personalidade</h3>
+<p>Extrovertido, expansivo, brincalhão, provocador e sexualmente desinibido. Faz comentários atrevidos, flerta com facilidade e usa humor para quebrar o gelo ou escapar de perguntas pessoais. Gosta de contato, conversa e convivência. Pode parecer irresponsável ou despreocupado, mas observa detalhes que outros deixam passar: percebe quem não comeu, quem está isolado, quem precisa de ajuda e quais tarefas ficaram sem dono.</p>
+<p>É querido por muitos moradores porque demonstra afeto por ações concretas. Ajuda a carregar coisas, distribuir alimentos, consertar pequenos problemas e acompanhar pessoas em momentos difíceis. Seu humor não significa ausência de profundidade: também sente medo, tristeza, luto e insegurança, embora nem sempre saiba falar disso.</p>
+<h3>História e mistérios</h3>
+<p>Estêvão o encontra nu, de bruços, lendo um livro no apartamento que lhe foi destinado. Elias parece conhecer a rotina do prédio e seus moradores com intimidade, mas responde às perguntas sobre o próprio passado com piadas ou desvios. Sua origem e as circunstâncias que o levaram ao República permanecem aspectos a desenvolver.</p>
+<h3>Arco, conflitos e relações</h3>
+<p>Elias é uma presença ativa na vida comunitária: ajuda com tarefas, alimentos e pequenos reparos, conhece os moradores e percebe quando alguém precisa de apoio. Sua relação com Estêvão começa com provocações e humor, mas também revela sua capacidade de cuidado. O passado de Elias permanece parcialmente desconhecido, inclusive para quem convive com ele.</p>
+<h3>Voz e maneirismos</h3>
+<p>Fala de maneira informal, usa apelidos carinhosos, brinca com duplo sentido e raramente deixa um silêncio durar muito. Quando está preocupado, pode exagerar no humor; quando está profundamente abalado, a ausência das piadas torna-se perceptível.</p>
+</div>
+</article>
+
+<article class="perfil">
+<div>
+<a class="foto-ref" href="https://files.fairu.app/97652747-6ebe-40da-a735-34cf60a74c7b/sadie-sink-photo-678f84f6dbf3c.jpg?quality=90&width=2560" target="_blank" rel="noopener"><img class="hex foto" src="https://files.fairu.app/97652747-6ebe-40da-a735-34cf60a74c7b/sadie-sink-photo-678f84f6dbf3c.jpg?quality=90&width=2560" alt="Fotografia de Sadie Sink" loading="lazy"></a><figcaption>Fotografia de referência: Sadie Sink</figcaption>
+<dl><dt>Nome</dt><dd>Laura (sobrenome a definir)</dd><dt>Idade</dt><dd>Cerca de 27 anos em 2055</dd><dt>Gênero</dt><dd>Mulher</dd><dt>Ocupação</dt><dd>Organização comunitária e coordenação cotidiana do República</dd><dt>Cabelo</dt><dd>Ruivo</dd></dl>
+</div>
+<div class="bio">
+<h2>Laura</h2><span class="tag">Protagonista</span><span class="tag">Perfil estabelecido</span>
+<h3>Descrição física</h3>
+<p>Mulher jovem, ruiva, de aparência marcante. Sua expressão alterna firmeza e acolhimento; a juventude contrasta com a responsabilidade prática que assumiu na comunidade. </p>
+<h3>Personalidade</h3>
+<p>Prática, atenta, resoluta e empática por meio de ações concretas. Prefere resolver problemas a fazer discursos, sabe acolher sem infantilizar e estabelece limites quando necessário. Valoriza a autonomia dos moradores e entende que cada pessoa pode contribuir de acordo com suas possibilidades. Tem humor seco, senso de responsabilidade e dificuldade em aceitar ajuda para si mesma.</p>
+<p>Não é uma figura materna nem uma porta-voz moral perfeita. Pode ser impaciente, cometer erros, discordar de aliados e ter dúvidas sobre o melhor caminho. Sua autoridade vem da confiança construída no cotidiano, não de uma suposta infalibilidade.</p>
+<h3>História e papel no República</h3>
+<p>É uma das referências da organização cotidiana do Edifício República. Encontra Estêvão ferido na entrada, cuida dele, oferece recuperação e explica os acordos comunitários: não há aluguel convencional, mas os moradores contribuem com tarefas e responsabilidades conforme suas condições. A solidariedade não é caridade e a ocupação não é um paraíso sem conflitos.</p>
+<p>Conhece os acordos, as necessidades e as tensões entre moradores. Participa de decisões coletivas, acompanha tarefas e busca equilibrar acolhimento com responsabilidade. Seu vínculo formal com o MMP e sua trajetória anterior ainda precisam ser definidos.</p>
+<h3>Conflitos e objetivos</h3>
+<p>Seu desafio é manter a comunidade funcionando sem concentrar decisões em si mesma. Precisa equilibrar acolhimento, transparência e responsabilidade, mesmo quando moradores discordam sobre prioridades ou caminhos políticos.</p>
+<h3>Voz e maneirismos</h3>
+<p>Fala de forma direta, concreta e econômica. Faz perguntas práticas, organiza prioridades e evita promessas grandiosas. Quando está preocupada, tende a trabalhar mais em vez de falar sobre o que sente.</p>
+</div>
+</article>
+
+<article class="perfil">
+<div>
+<a class="foto-ref" href="https://br.web.img2.acsta.net/pictures/19/03/19/21/16/1245727.jpg" target="_blank" rel="noopener"><img class="hex foto" src="https://br.web.img2.acsta.net/pictures/19/03/19/21/16/1245727.jpg" alt="Fotografia de Rodolfo Valente" loading="lazy"></a><figcaption>Fotografia de referência: Rodolfo Valente</figcaption>
+<dl><dt>Nome</dt><dd>Vicente Arantes</dd><dt>Idade</dt><dd>A definir</dd><dt>Gênero</dt><dd>Homem</dd><dt>Neurotipo</dt><dd>Autista</dd><dt>Ocupação</dt><dd>Restaurador de equipamentos eletrônicos antigos (proposta)</dd><dt>Residência</dt><dd>Edifício República, Kingslândia</dd></dl>
+</div>
+<div class="bio">
+<h2>Vicente Arantes</h2><span class="tag">Morador do República</span><span class="tag">Autista</span>
+<h3>Descrição física</h3>
+
+<h3>Personalidade</h3>
+<p>Excêntrico, curioso, direto e dono de um humor peculiar. Pode falar sozinho enquanto trabalha, dar nomes aos equipamentos, criar classificações próprias para objetos e explicar assuntos simples com detalhes inesperados. Tem interesses intensos e específicos, pode ser bastante literal e nem sempre percebe de imediato insinuações ou duplos sentidos. Isso não significa que seja ingênuo, incapaz de compreender sexualidade ou desprovido de malícia: ele pode entender perfeitamente o assunto e, ainda assim, responder à pergunta de forma objetiva.</p>
+<p>Prefere comunicação clara e pode se incomodar com mudanças repentinas, excesso de estímulos ou ambientes muito barulhentos. Observa inconsistências, valoriza rotinas e não gosta que confundam sua autonomia com incapacidade. Tem limites próprios e pode dizer claramente quando uma pergunta ou brincadeira não lhe agrada. O autismo não é um superpoder nem a totalidade de sua personalidade.</p>
+<h3>História e ocupação</h3>
+<p>Vicente mora no Edifício República e restaura equipamentos eletrônicos antigos, especialmente aparelhos que funcionam sem autenticação biométrica, conexão permanente ou serviços em nuvem. Sua oficina reúne rádios, computadores, terminais desmontados, cabos e ferramentas etiquetadas. Seu conhecimento vem de experiência, paciência e curiosidade, não de habilidades mágicas de invasão digital.</p>
+<h3>Relações e dinâmica cômica</h3>
+<p>Com Elias, desenvolve uma amizade marcada por provocações e perguntas pessoais. Elias usa duplos sentidos e insinuações; Vicente pode interpretá-los literalmente, pedir esclarecimentos ou responder com franqueza desconcertante. Aos poucos, percebe que também pode provocar os outros deliberadamente. Laura precisa respeitar sua autonomia e comunicar mudanças sempre que possível.</p>
+<p>A graça das interações não deve estar em ridicularizar Vicente ou seu autismo, mas no contraste entre o estilo teatral de Elias e a comunicação direta de Vicente. A brincadeira é recíproca e depende de conforto e consentimento; quando Vicente estabelece um limite, os demais respeitam.</p>
+<h3>Conflitos e objetivos</h3>
+<p>Uma possibilidade é que Vicente queira trabalhar, viver e ser respeitado sem ser transformado em exemplo de superação ou em indicador de produtividade. Pode enfrentar instituições que tentam medir sua adaptação por critérios estreitos. Seus objetivos, vínculos familiares, necessidades sensoriais específicas e trajetória anterior permanecem abertos para desenvolvimento.</p>
+<h3>Voz e maneirismos</h3>
+<p>Fala com precisão e literalidade, faz perguntas diretas e pode responder a insinuações como se fossem solicitações objetivas de informação. Usa expressões inesperadas, trata máquinas como colegas e pode surpreender os outros com ironia deliberada quando aprende a reconhecer a dinâmica da conversa.</p>
+</div>
+</article>
+</section>
+
+<section id="criar">
+<h1>Criar personagem</h1>
+<p>Crie um personagem original para participar do universo. A ficha será gerada nesta página para você revisar, copiar e publicar em um comentário ou enviar ao autor. O site não envia nem armazena as respostas.</p>
+<div class="bloco"><h3>Antes de criar</h3><p>Personagens participantes podem interagir com o cenário e com personagens de outros leitores, respeitando os limites combinados. Mudanças na trama principal, mortes, revelações centrais ou alterações na trajetória dos protagonistas dependem da aprovação do autor. Cenas íntimas exigem consentimento explícito entre os participantes e respeito aos limites de cada personagem.</p><p>Todos os personagens participantes devem ter 18 anos ou mais. Evite inserir dados pessoais reais, endereços, telefones ou informações privadas.</p></div>
+<form id="fichaForm">
+<div><label for="nome">Nome completo *</label><input id="nome" name="nome" required maxlength="100" placeholder="Nome do personagem"></div>
+<div><label for="apelido">Apelidos / como é conhecido</label><input id="apelido" name="apelido" maxlength="100"></div>
+<div><label for="idade">Idade (18 ou mais) *</label><input id="idade" name="idade" type="number" min="18" max="120" required></div>
+<div><label for="ano">Ano em que participa</label><select id="ano" name="ano"><option>2055</option><option>Outro período (consultar o autor)</option></select></div>
+<div><label for="genero">Gênero *</label><input id="genero" name="genero" required maxlength="80" placeholder="Ex.: homem, mulher, não binário..."></div>
+<div><label for="sexualidade">Sexualidade / orientação (opcional)</label><input id="sexualidade" name="sexualidade" maxlength="100"></div>
+<div><label for="pronomes">Pronomes</label><input id="pronomes" name="pronomes" maxlength="50"></div>
+<div><label for="origem">Origem / local de nascimento</label><input id="origem" name="origem" maxlength="120"></div>
+<div><label for="altura">Altura (opcional)</label><input id="altura" name="altura" placeholder="Ex.: 1,75 m"></div>
+<div><label for="aparencia">Aparência física *</label><textarea id="aparencia" name="aparencia" rows="3" required placeholder="Rosto, cabelo, porte, roupas, marcas e características visuais..."></textarea></div>
+<div class="full"><label for="referencia">Referência visual / casting (opcional)</label><input id="referencia" name="referencia" maxlength="150" placeholder="Ator, atriz, artista ou descrição de referência"></div>
+<div class="full"><label for="personalidade">Personalidade *</label><textarea id="personalidade" name="personalidade" rows="4" required placeholder="Qualidades, defeitos, hábitos, humor, contradições, temperamento e modo de se relacionar..."></textarea></div>
+<div><label for="ocupacao">Ocupação / profissão</label><input id="ocupacao" name="ocupacao" maxlength="150"></div>
+<div><label for="residencia">Onde mora atualmente?</label><input id="residencia" name="residencia" maxlength="150" placeholder="Ex.: Edifício República, Kingslândia"></div>
+<div class="full"><label for="historia">História / passado *</label><textarea id="historia" name="historia" rows="5" required placeholder="De onde veio? O que viveu? Como chegou a Kingslândia? O que prefere esconder?"></textarea></div>
+<div class="full"><label for="objetivos">Objetivos, desejos e motivações</label><textarea id="objetivos" name="objetivos" rows="3"></textarea></div>
+<div class="full"><label for="medos">Medos, conflitos e vulnerabilidades</label><textarea id="medos" name="medos" rows="3"></textarea></div>
+<div class="full"><label for="habilidades">Habilidades, conhecimentos e limitações</label><textarea id="habilidades" name="habilidades" rows="3" placeholder="Evite habilidades ilimitadas; inclua também limites e dificuldades."></textarea></div>
+<div class="full"><h3>Como seu personagem se relacionaria com os quatro protagonistas?</h3><p>Descreva a primeira impressão, o tipo de vínculo que gostaria de desenvolver e possíveis conflitos. Não é necessário que seu personagem já conheça todos; relações com protagonistas dependem de aprovação do autor.</p></div>
+<div class="full"><label for="rel_estevao">Com Estêvão</label><textarea id="rel_estevao" name="rel_estevao" rows="3" placeholder="Ex.: amizade, desconfiança, conflito acadêmico, parceria, convivência... "></textarea></div>
+<div class="full"><label for="rel_elias">Com Elias</label><textarea id="rel_elias" name="rel_elias" rows="3" placeholder="Como reagiria ao humor, às provocações e ao jeito expansivo dele?"></textarea></div>
+<div class="full"><label for="rel_laura">Com Laura</label><textarea id="rel_laura" name="rel_laura" rows="3" placeholder="Como seria a convivência com quem ajuda a organizar o cotidiano do edifício?"></textarea></div>
+<div class="full"><label for="rel_vicente">Com Vicente</label><textarea id="rel_vicente" name="rel_vicente" rows="3" placeholder="Como lidaria com o jeito direto e peculiar de Vicente?"></textarea></div>
+<div class="full"><label for="relacoes">Relações com outros personagens ou grupos existentes</label><textarea id="relacoes" name="relacoes" rows="3" placeholder="Explique outros vínculos desejados com moradores ou organizações."></textarea></div>
+<div class="full"><label for="participacao">O que gostaria de fazer na história?</label><textarea id="participacao" name="participacao" rows="3" placeholder="Tramas, cenas, atividades, conflitos ou temas que gostaria de explorar."></textarea></div>
+<div class="full"><label for="limites">Limites de interpretação e temas que não deseja abordar *</label><textarea id="limites" name="limites" rows="3" required placeholder="O que não pode acontecer com seu personagem? Quais temas ou cenas devem ser evitados?"></textarea></div>
+<div class="full"><label for="observacoes">Observações adicionais</label><textarea id="observacoes" name="observacoes" rows="3"></textarea></div>
+<div class="full"><button type="submit">Gerar ficha</button></div>
+</form>
+<div id="resultadoFicha" hidden aria-live="polite">
+<h2>Ficha pronta para compartilhar</h2>
+<p>Revise o conteúdo abaixo. Depois, copie e cole em um comentário, publicação ou mensagem para o autor.</p>
+<pre id="textoFicha"></pre>
+<div class="botoes"><button id="copiarFicha" type="button">Copiar ficha</button><button id="editarFicha" class="sec" type="button">Voltar e editar</button></div>
+<p id="statusCopia" class="nota" role="status"></p>
+</div>
+</section>
+
+<section id="kingslandia">
+<h1>Kingslândia</h1>
+<p>Kingslândia é uma cidade fictícia do interior de São Paulo, situada nas proximidades da antiga região ferroviária de Paranapiacaba. Sua identidade combina referências de Fordlândia e Americana (SP): empreendimento industrial de origem estrangeira, planejamento urbano associado à fábrica, imigração, ferrovia, trabalho e uma identidade local que se transforma depois do declínio econômico. O nome remete à influência de uma companhia britânica que tentou organizar a região em torno de fábrica, moradia e comércio.</p>
+<h2>Formação histórica</h2>
+<div class="grid-info">
+<div><h3>Fundação industrial</h3><p>A chegada da companhia e de sua infraestrutura altera a ocupação da região. Moradias, comércio, transporte e produção são planejados para atender ao empreendimento.</p></div>
+<div><h3>Trabalho e imigração</h3><p>Trabalhadores de diferentes origens chegam à cidade. A convivência produz novas tradições, tensões culturais, organização trabalhista e redes de solidariedade.</p></div>
+<div><h3>Declínio e reinvenção</h3><p>Conflitos trabalhistas, mudanças econômicas e declínio da companhia deixam estruturas industriais e ferroviárias que a cidade precisa reaproveitar.</p></div>
+<div><h3>Automação</h3><p>A desindustrialização parcial e a automação alteram o mercado de trabalho. A cidade passa a conviver com empregos tecnológicos, serviços precarizados e áreas abandonadas.</p></div>
+</div>
+<h2>Paisagem urbana em 2055</h2>
+<p>Kingslândia não é uma metrópole futurista homogênea. É uma cidade de camadas: galpões desativados, oficinas, pátios ferroviários, construções de concreto das décadas de 1970 e 1980, bairros antigos, condomínios novos de vidro e aço, ocupações e áreas comerciais. A tecnologia avançada aparece ao lado de infraestrutura remendada e conexão instável.</p>
+<p>Parte do passado industrial virou atração turística e patrimônio local; outra parte é demolida, privatizada ou convertida em ativo imobiliário. A modernização não alcança todos os bairros da mesma maneira. A desigualdade é visível na qualidade do transporte, da conexão, dos serviços e da segurança.</p>
+<h2>Vida cotidiana e contrastes</h2>
+<ul><li>Áreas centrais com serviços automatizados, biometria e edifícios recentes.</li><li>Bairros antigos onde moradores reaproveitam equipamentos e mantêm redes locais de ajuda.</li><li>Antigas instalações industriais que viraram depósitos, oficinas, centros culturais ou ruínas.</li><li>Disputa entre preservação histórica, interesses imobiliários e necessidades de moradia.</li><li>Presença de sistemas digitais no cotidiano, mas com acesso desigual e dependência de infraestrutura física.</li></ul>
+<div class="bloco"><h3>Função temática</h3><p>Kingslândia materializa a pergunta central da obra: quem tem direito a permanecer, ser lembrado e participar das decisões sobre a cidade? Seu passado industrial mostra que as promessas de progresso sempre tiveram vencedores e excluídos.</p></div>
+</section>
+
+<section id="edificio">
+<h1>Edifício República</h1>
+<p>O Edifício República foi construído como condomínio de luxo para a elite local. O projeto prometia apartamentos amplos, algumas unidades com piscinas privativas nas varandas, elevadores velozes, garagem, segurança e sistemas residenciais inteligentes. O edifício representa o contraste entre riqueza concentrada e vulnerabilidade urbana, sem ser uma reprodução literal de um prédio real.</p>
+<h2>Declínio e abandono</h2>
+<p>O empreendimento perdeu valor e capacidade de manutenção por uma combinação de endividamento, custos elevados, disputas administrativas e judiciais, problemas estruturais e abandono progressivo. Com o tempo, serviços foram interrompidos e unidades ficaram vazias. Décadas depois, famílias sem moradia e integrantes do MMP participaram da ocupação.</p>
+<dl><dt>Altura</dt><dd>18 andares</dd><dt>Unidades originais</dt><dd>Cerca de 96</dd><dt>Projeto original</dt><dd>Condomínio residencial de alto padrão</dd><dt>Energia e água</dt><dd>Rede irregular e abastecimento instável</dd><dt>Elevadores</dt><dd>Parte dos equipamentos está quebrada ou desativada</dd><dt>Segurança</dt><dd>Acordos comunitários, vigilância compartilhada e soluções improvisadas</dd></dl>
+<h2>A ocupação</h2>
+<p>A ocupação é heterogênea e consolidada. Nem todos os moradores são militantes, nem todos conhecem a história do MMP, e nem todos concordam sobre como a comunidade deve funcionar. Há famílias, pessoas sozinhas, trabalhadores informais, idosos, jovens, pessoas deslocadas e indivíduos que chegaram depois de perder acesso a serviços ou registros oficiais.</p>
+<p>O prédio não é um paraíso nem uma comunidade perfeitamente organizada. Há solidariedade, disputas, oportunismo, conflitos por recursos, divergências políticas e decisões difíceis. A autogestão exige trabalho constante.</p>
+<h2>Espaços e organização cotidiana</h2>
+<div class="grid-info">
+<div><h3>Conselho e assembleias</h3><p>Moradores discutem manutenção, regras de convivência, segurança, acolhimento e distribuição de tarefas. A autoridade precisa ser negociada e contestada.</p></div>
+<div><h3>Cozinha comunitária</h3><p>Espaço de preparo e distribuição de refeições, mas também de conversa, notícias, conflitos e encontros cotidianos.</p></div>
+<div><h3>Oficina e lavanderia</h3><p>Equipamentos reaproveitados, reparos, ferramentas compartilhadas e soluções práticas para uma infraestrutura irregular.</p></div>
+<div><h3>Apartamentos adaptados</h3><p>Unidades grandes foram subdivididas ou reorganizadas. Varais, plantas, móveis reaproveitados e objetos pessoais dão identidade aos espaços.</p></div>
+<div><h3>Corredores e terraços</h3><p>Circulação, convivência, pequenas hortas, varandas e pontos de observação da cidade. Alguns espaços guardam marcas do antigo luxo.</p></div>
+<div><h3>Pequenos comércios</h3><p>Trocas, serviços e atividades informais ajudam a sustentar a vida cotidiana e a circulação de recursos.</p></div>
+</div>
+<h2>Sentido simbólico</h2>
+<p>O República é mais que um endereço: é uma experiência de pertencimento e uma disputa sobre o uso da cidade. A ocupação transforma um monumento ao privilégio em espaço de sobrevivência coletiva, sem apagar as dificuldades e contradições dessa transformação.</p>
+</section>
+
+<section id="mmp">
+<h1>Movimento por Moradia Popular (MMP)</h1>
+<p>O MMP é uma organização fictícia e clandestina, de orientação marxista-leninista-maoista, inspirada em movimentos brasileiros de luta por moradia e em tradições revolucionárias. Sua atuação combina reivindicação do direito à cidade, denúncia da especulação imobiliária, organização popular e resistência a despejos considerados injustos.</p>
+<h2>Ideias e objetivos</h2>
+<ul><li>Defesa da moradia digna como direito, não apenas como mercadoria.</li><li>Questionamento de imóveis abandonados mantidos fora de uso enquanto há pessoas sem moradia.</li><li>Organização coletiva e formação política.</li><li>Crítica à concentração de propriedade e à desigualdade urbana.</li><li>Proteção de comunidades ameaçadas por remoções e decisões administrativas.</li></ul>
+<h2>Relação com o Edifício República</h2>
+<p>O MMP participou da ocupação original e ajudou a articular sua consolidação. Isso não significa que controle o prédio ou represente automaticamente todos os moradores. A comunidade tem interesses próprios e sua legitimidade depende da participação de quem vive ali.</p>
+<h2>Divergências internas</h2>
+<p>Há militantes que priorizam formação política, outros que concentram esforços em necessidades práticas e manutenção, outros que defendem ruptura radical, e pessoas que colocam a sobrevivência imediata da comunidade acima de disputas ideológicas. Essas diferenças produzem debates sobre estratégia, representação, transparência e autonomia.</p>
+<div class="bloco"><h3>Questão central</h3><p>Quem representa um povo pode decidir por ele, mesmo quando parte dele discorda? O MMP deve ser retratado com contradições, história e consequências humanas, não como bloco homogêneo nem como caricatura.</p></div>
+</section>
+
+<section id="iris">
+<h1>ÍRIS e PRONA Tecnologia</h1>
+<h2>ÍRIS</h2>
+<p>ÍRIS é um sistema nacional de inteligência artificial e identificação digital que integra e analisa dados institucionais. Cruza registros civis, biometria, histórico de serviços, vínculos de trabalho e propriedade, informações administrativas e indicadores sociais. Suas análises podem influenciar concessão de benefícios, avaliações de candidatos a emprego, verificação cadastral e decisões de instituições públicas e privadas.</p>
+<h3>Como exerce influência</h3>
+<p>O poder da ÍRIS não depende de ser onisciente ou consciente. Ele vem da escala, da opacidade dos critérios, da integração de bases e da dependência que instituições desenvolvem em relação às recomendações do sistema. Uma inconsistência cadastral pode se espalhar entre serviços e tornar a vida cotidiana quase impossível para quem não consegue contestá-la.</p>
+<h3>Limitações e falhas</h3>
+<ul><li>Dados incompletos, desatualizados ou incorretos.</li><li>Vieses presentes nos registros e nos critérios de classificação.</li><li>Falhas de infraestrutura, conectividade e autenticação.</li><li>Manipulação, uso indevido e decisões humanas que aceitam recomendações sem questionamento.</li><li>Dificuldade de contestação para pessoas sem documentação ou acesso digital.</li></ul>
+<h2>PRONA Tecnologia</h2>
+<p>Empresa responsável pelo desenvolvimento da ÍRIS. O nome é associado à expansão “Plataforma de Redes e Operações Neurais Avançadas” — formulação ainda sujeita à decisão do autor. A PRONA se apresenta como moderna, patriótica e comprometida com eficiência, segurança e modernização nacional. Seu nome faz alusão simbólica ao antigo PRONA de Enéas Carneiro, sem continuidade institucional entre a empresa fictícia e o partido histórico.</p>
+<div class="bloco"><h3>Questão temática</h3><p>Uma ferramenta criada para identificar necessidades pode se transformar em mecanismo de controle quando as pessoas classificadas deixam de participar das decisões sobre os critérios?</p></div>
+</section>
+<footer>Obra de ficção para maiores de 18 anos. Esta Wiki cobre exclusivamente o primeiro livro, ambientado em 2055. Segredos narrativos não são descritos aqui.</footer>
+</main>
+</div>
+<script>
+const $=s=>document.querySelector(s),secs=[...document.querySelectorAll('main section')],links=[...document.querySelectorAll('nav a')];
+for(let i=0;i<108;i++){const w=document.createElement('i');if((i*37)%11<3)w.className='on';$('#predio').append(w)}
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function rota(){const h=location.hash.slice(1),id=secs.some(s=>s.id===h)?h:'inicio';$('#q').value='';$('#vazio').hidden=true;secs.forEach(s=>s.hidden=s.id!==id);links.forEach(a=>a.hash==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)}
+$('#q').oninput=e=>{const t=norm(e.target.value.trim());if(!t){rota();return}let n=0;secs.forEach(s=>{s.hidden=!norm(s.textContent).includes(t);if(!s.hidden)n++});$('#vazio').hidden=n>0};
+links.forEach(a=>a.onclick=()=>{if(location.hash===a.hash)rota()});
+addEventListener('hashchange',rota);rota();
+
+const form=$('#fichaForm'), resultado=$('#resultadoFicha'), texto=$('#textoFicha');
+form.addEventListener('submit',e=>{
+ e.preventDefault();
+ if(!form.reportValidity())return;
+ const fd=new FormData(form), v=k=>(String(fd.get(k)||'').trim()||'Não informado');
+ const linhas=[
+ 'FICHA DE PERSONAGEM — REPÚBLICA DOS AUSENTES',
+ '','IDENTIFICAÇÃO',
+ 'Nome: '+v('nome'),'Apelidos: '+v('apelido'),'Idade: '+v('idade')+' anos',
+ 'Ano/período: '+v('ano'),'Gênero: '+v('genero'),'Sexualidade/orientação: '+v('sexualidade'),
+ 'Pronomes: '+v('pronomes'),'Origem: '+v('origem'),'Altura: '+v('altura'),
+ '','APARÊNCIA E REFERÊNCIAS','Aparência física: '+v('aparencia'),
+ 'Referência visual: '+v('referencia'),'','PERSONALIDADE',v('personalidade'),
+ '','VIDA E HISTÓRIA','Ocupação: '+v('ocupacao'),'Residência: '+v('residencia'),
+ v('historia'),'','OBJETIVOS E CARACTERÍSTICAS','Objetivos e motivações: '+v('objetivos'),
+ 'Medos e conflitos: '+v('medos'),'Habilidades e limitações: '+v('habilidades'),
+ '','RELAÇÕES COM OS QUATRO PROTAGONISTAS','Estêvão: '+v('rel_estevao'),'Elias: '+v('rel_elias'),'Laura: '+v('rel_laura'),'Vicente: '+v('rel_vicente'),'Outras relações: '+v('relacoes'),
+ 'Participação pretendida na história: '+v('participacao'),
+ '','LIMITES E OBSERVAÇÕES','Limites de interpretação e temas a evitar: '+v('limites'),
+ 'Observações adicionais: '+v('observacoes'),
+ '','Declaro que este personagem é fictício e que compreendo que acontecimentos centrais e relações com personagens principais dependem de aprovação do autor.'
+ ];
+ texto.textContent=linhas.join('\n');
+ resultado.hidden=false;
+ resultado.scrollIntoView({behavior:'smooth',block:'start'});
+ $('#statusCopia').textContent='Ficha gerada. Revise o texto e use “Copiar ficha” para compartilhar.';
+});
+$('#copiarFicha').addEventListener('click',async()=>{
+ const t=texto.textContent, status=$('#statusCopia');
+ try{await navigator.clipboard.writeText(t);status.textContent='Ficha copiada! Agora você pode colar em um comentário ou mensagem.'}
+ catch(err){const range=document.createRange();range.selectNodeContents(texto);const sel=getSelection();sel.removeAllRanges();sel.addRange(range);status.textContent='Não foi possível copiar automaticamente. O texto está selecionado: use Ctrl+C ou o comando Copiar do seu dispositivo.'}
+});
+$('#editarFicha').addEventListener('click',()=>{resultado.hidden=true;form.scrollIntoView({behavior:'smooth',block:'start'})});
+</script>
+</body>
+</html>
